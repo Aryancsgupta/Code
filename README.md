@@ -86,9 +86,15 @@ GOOGLE_CLIENT_SECRET=your-google-client-secret
 
 LINKEDIN_CLIENT_ID=your-linkedin-client-id
 LINKEDIN_CLIENT_SECRET=your-linkedin-client-secret
+
+ADMIN_EMAIL=admin@example.com
+ADMIN_PASSWORD=replace-with-a-strong-admin-password
+ADMIN_NAME=Admin User
 ```
 
 Do not commit the real `.env` file or credentials.
+
+To create or update the administrator account, run `node setupAdmin.js` from the `backend` directory after setting the admin environment variables.
 
 ## Running the Application
 
